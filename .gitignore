@@ -19,9 +19,9 @@ htmlcov/
 backend/data.db
 backend/*.db
 backend/uploads/*
-!backend/uploads/说明.txt
+!backend/uploads/README.md
 backend/outputs/*
-!backend/outputs/说明.txt
+!backend/outputs/README.md
 
 # Frontend
 frontend/node_modules/
