@@ -1,8 +1,10 @@
-# DocFusion 文档理解与多源数据融合系统
+# 基于大语言模型的文档理解与多源数据融合系统
 
-DocFusion 是一个面向文档理解、信息抽取、智能问答和模板填表的本地 Web 应用。项目由 FastAPI 后端和 Vite + React 前端组成，支持上传文本、Word、Excel、PDF 与图片等文件，结合大语言模型完成结构化抽取、跨文档问答、表格自动填充和文档编辑操作。
+English alias: **DocFusion**
 
-DocFusion is a local web application for document understanding, information extraction, intelligent Q&A, and template-based table filling. It combines a FastAPI backend with a Vite + React frontend, and supports text, Word, Excel, PDF, and image files. With LLM integration, it can extract structured information, answer questions across documents, fill spreadsheet templates, and assist document editing.
+基于大语言模型的文档理解与多源数据融合系统（DocFusion）是一个面向文档理解、信息抽取、智能问答和模板填表的本地 Web 应用。项目由 FastAPI 后端和 Vite + React 前端组成，支持上传文本、Word、Excel、PDF 与图片等文件，结合大语言模型完成结构化抽取、跨文档问答、表格自动填充和文档编辑操作。
+
+DocFusion is an LLM-powered document understanding and multi-source data fusion system. It is a local web application for document understanding, information extraction, intelligent Q&A, and template-based table filling. It combines a FastAPI backend with a Vite + React frontend, and supports text, Word, Excel, PDF, and image files. With LLM integration, it can extract structured information, answer questions across documents, fill spreadsheet templates, and assist document editing.
 
 ## 功能特性 / Features
 
